@@ -1,0 +1,41 @@
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1e1e1e;
+}
+
+.container {  
+    display: flex; /*Para que seja flexível*/
+    justify-content: left; /*Alinha horizontalmente os elementos filhos à esquerda*/   
+    align-items: center;  /*Alinha verticalmente os elementos filhos ao centro*/
+    gap: 20px; /*Espaçamento entre os elementos filhos*/
+    height: 400px;
+    margin: 20px;  
+}
+
+#draw{
+    border-radius: 20px;
+    border: 4px solid #ee285d;
+    background-color: white;   
+}
+
+#colorPicker {
+  width: 50px;
+  height: 50px;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  background: none;
+}
+
+#logo{
+    width: 300px;
+    height: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
